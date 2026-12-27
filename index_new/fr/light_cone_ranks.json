@@ -4284,6 +4284,69 @@
             ]
         ]
     },
+    "23066": {
+        "id": "23066",
+        "skill": "Flemme totale",
+        "desc": "Augmente les DGT critiques du porteur de #1[i]% et son taux de régénération d'énergie de #5[i]%. Lorsque le porteur utilise une ATQ normale, il obtient l'effet En-cas pendant 2 tours. Lorsque l'effet En-cas est actif, l'ATQ du porteur augmente de #2[i]%. Au début du combat ou lorsque le porteur utilise son ultime, il obtient l'effet Boisson glacée pendant 3 tours. Lorsque l'effet Boisson glacée est actif, les DGT d'ATQ normale et d'ultime infligés par le porteur ignorent #3[i]% de la DÉF des cibles. Lorsque le porteur cumule simultanément les effets En-cas et Boisson glacée, il obtient également l'effet Bonne humeur, et les DGT d'ATQ normale et d'ultime infligés ignorent #4[i]% supplémentaires de la DÉF des cibles.",
+        "params": [
+            [0.24, 0.2, 0.12, 0.12, 0.12],
+            [0.28, 0.23, 0.14, 0.14, 0.14],
+            [0.32, 0.26, 0.16, 0.16, 0.16],
+            [0.36, 0.29, 0.18, 0.18, 0.18],
+            [0.4, 0.32, 0.2, 0.2, 0.2]
+        ],
+        "properties": [
+            [
+                { "type": "CriticalDamageBase", "value": 0.24 },
+                { "type": "SPRatioBase", "value": 0.12 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.28 },
+                { "type": "SPRatioBase", "value": 0.14 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.32 },
+                { "type": "SPRatioBase", "value": 0.16 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.36 },
+                { "type": "SPRatioBase", "value": 0.18 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.4 },
+                { "type": "SPRatioBase", "value": 0.2 }
+            ]
+        ]
+    },
+    "23067": {
+        "id": "23067",
+        "skill": "Chant",
+        "desc": "Augmente l'ATQ du porteur de #1[i]%. Après que le porteur a utilisé son ultime, avance l'action de tous les alliés de #2[i]%, et le porteur obtient Notre mélodie, ce qui augmente les DGT critiques de tous les alliés de #3[i]% pendant #4[i] tours.",
+        "params": [
+            [0.36, 0.24, 0.4, 4],
+            [0.45, 0.24, 0.5, 4],
+            [0.54, 0.24, 0.6, 4],
+            [0.63, 0.24, 0.7, 4],
+            [0.72, 0.24, 0.8, 4]
+        ],
+        "properties": [
+            [
+                { "type": "AttackAddedRatio", "value": 0.36 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.45 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.54 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.63 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.72 }
+            ]
+        ]
+    },
     "24000": {
         "id": "24000",
         "skill": "Comme un aimant",

@@ -4284,6 +4284,69 @@
             ]
         ]
     },
+    "23066": {
+        "id": "23066",
+        "skill": "摸魚",
+        "desc": "使裝備者的暴擊傷害提高#1[i]%，能量恢復效率提高#5[i]%。裝備者發動普通攻擊時，獲得【零食】，持續 2 回合。持有【零食】時，裝備者的攻擊力提高#2[i]%。裝備者戰鬥開始時或施放終結技時，獲得【冰飲】，持續 3 回合。持有【冰飲】時，裝備者造成的普通攻擊和終結技傷害無視目標#3[i]%的防禦力。同時持有【零食】和【冰飲】時，額外獲得【好心情】，造成的普通攻擊和終結技傷害額外無視目標#4[i]%的防禦力。",
+        "params": [
+            [0.24, 0.2, 0.12, 0.12, 0.12],
+            [0.28, 0.23, 0.14, 0.14, 0.14],
+            [0.32, 0.26, 0.16, 0.16, 0.16],
+            [0.36, 0.29, 0.18, 0.18, 0.18],
+            [0.4, 0.32, 0.2, 0.2, 0.2]
+        ],
+        "properties": [
+            [
+                { "type": "CriticalDamageBase", "value": 0.24 },
+                { "type": "SPRatioBase", "value": 0.12 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.28 },
+                { "type": "SPRatioBase", "value": 0.14 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.32 },
+                { "type": "SPRatioBase", "value": 0.16 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.36 },
+                { "type": "SPRatioBase", "value": 0.18 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.4 },
+                { "type": "SPRatioBase", "value": 0.2 }
+            ]
+        ]
+    },
+    "23067": {
+        "id": "23067",
+        "skill": "詠唱",
+        "desc": "使裝備者的攻擊力提高#1[i]%，裝備者施放終結技後，使我方全體行動提前#2[i]%，同時裝備者獲得【你我的旋律】，使我方全體的暴擊傷害提高#3[i]%，持續#4[i]回合。",
+        "params": [
+            [0.36, 0.24, 0.4, 4],
+            [0.45, 0.24, 0.5, 4],
+            [0.54, 0.24, 0.6, 4],
+            [0.63, 0.24, 0.7, 4],
+            [0.72, 0.24, 0.8, 4]
+        ],
+        "properties": [
+            [
+                { "type": "AttackAddedRatio", "value": 0.36 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.45 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.54 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.63 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.72 }
+            ]
+        ]
+    },
     "24000": {
         "id": "24000",
         "skill": "撲火",

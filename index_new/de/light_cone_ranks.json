@@ -4284,6 +4284,69 @@
             ]
         ]
     },
+    "23066": {
+        "id": "23066",
+        "skill": "Faulenzen",
+        "desc": "Erhöht den KRIT-SCH des Trägers um #1[i]% und die Energie-Wiederherstellungsrate um #5[i]%. Beim Einsatz des Standardangriffs erhält der Träger für 2 Rd. „Snack“. Wenn der Träger Snack besitzt, wird sein ANG um #2[i]% erhöht. Zu Beginn des Kampfes oder beim Einsatz seines Ultimates erhält der Träger für 3 Rd. „Kaltgetränk“. Wenn der Träger Kaltgetränk besitzt, ignoriert der von ihm verursachte Standardangriffs- und Ultimate-SCH #3[i]% der VTD des Ziels. Wenn der Träger gleichzeitig Snack und Kaltgetränk besitzt, erhält er zusätzlich „Gute Laune“, wodurch der verursachte Standardangriffs- und Ultimate-SCH zusätzlich #4[i]% der VTD des Ziels ignoriert.",
+        "params": [
+            [0.24, 0.2, 0.12, 0.12, 0.12],
+            [0.28, 0.23, 0.14, 0.14, 0.14],
+            [0.32, 0.26, 0.16, 0.16, 0.16],
+            [0.36, 0.29, 0.18, 0.18, 0.18],
+            [0.4, 0.32, 0.2, 0.2, 0.2]
+        ],
+        "properties": [
+            [
+                { "type": "CriticalDamageBase", "value": 0.24 },
+                { "type": "SPRatioBase", "value": 0.12 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.28 },
+                { "type": "SPRatioBase", "value": 0.14 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.32 },
+                { "type": "SPRatioBase", "value": 0.16 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.36 },
+                { "type": "SPRatioBase", "value": 0.18 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.4 },
+                { "type": "SPRatioBase", "value": 0.2 }
+            ]
+        ]
+    },
+    "23067": {
+        "id": "23067",
+        "skill": "Gesang",
+        "desc": "Erhöht den ANG des Trägers um #1[i]%. Nachdem der Träger den Ultimate eingesetzt hat, wird die Aktion aller Verbündeten um #2[i]% vorgezogen. Gleichzeitig erhält der Träger „Unsere Melodie“, wodurch der KRIT-SCH aller Verbündeten für #4[i] Rd. um #3[i]% erhöht wird.",
+        "params": [
+            [0.36, 0.24, 0.4, 4],
+            [0.45, 0.24, 0.5, 4],
+            [0.54, 0.24, 0.6, 4],
+            [0.63, 0.24, 0.7, 4],
+            [0.72, 0.24, 0.8, 4]
+        ],
+        "properties": [
+            [
+                { "type": "AttackAddedRatio", "value": 0.36 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.45 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.54 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.63 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.72 }
+            ]
+        ]
+    },
     "24000": {
         "id": "24000",
         "skill": "Wie Motten ins Licht",

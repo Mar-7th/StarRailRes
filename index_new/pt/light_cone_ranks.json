@@ -4258,7 +4258,7 @@
     "23065": {
         "id": "23065",
         "skill": "Turnê de Improviso",
-        "desc": "Aumenta a VEL básica do usuário em #1[i]. Ao usar uma Perícia em outro aliado, ganha #2[i] Piada. Esse efeito pode ser ativado no máximo uma vez a cada #3[i] rodada(s). Em seguida, faz com que todos os aliados ignorem #4[i]% da DEF do inimigo-alvo ao causar Dano durante esta batalha. Esse efeito não pode ser acumulado.",
+        "desc": "Aumenta a VEL base do usuário em #1[i]. Ao usar uma Perícia em outro aliado, ganha #2[i] ponto(s) de \"Piada\". Esse efeito pode ser ativado no máximo uma vez a cada #3[i] rodada(s). Em seguida, faz com que todos os aliados ignorem #4[i]% da DEF do inimigo-alvo ao causar Dano durante esta batalha. Esse efeito não pode ser acumulado.",
         "params": [
             [12, 10, 1, 0.16],
             [14, 12, 1, 0.18],
@@ -4281,6 +4281,69 @@
             ],
             [
                 { "type": "BaseSpeed", "value": 20 }
+            ]
+        ]
+    },
+    "23066": {
+        "id": "23066",
+        "skill": "Ficar de Bobeira",
+        "desc": "Aumenta o Dano CRIT do usuário em #1[i]% e a Taxa de Regeneração de Energia em #5[i]%. Quando o usuário usa um ATQ Básico, ele recebe \"Lanchinho\", que dura por 2 rodadas. Enquanto \"Lanchinho\" estiver ativo, o ATQ do usuário aumenta em #2[i]%. Quando o combate começa ou quando o usuário usa sua Perícia Suprema, ele recebe \"Bebida Gelada\", que dura por 3 rodadas. Enquanto \"Bebida Gelada\" estiver ativa, o Dano de ATQ Básico e de Perícia Suprema causado pelo usuário ignora #3[i]% da DEF do alvo. Quando o usuário tem \"Lanchinho\" e \"Bebida Gelada\" ao mesmo tempo, ele também recebe \"Bom Humor\", e o Dano de ATQ Básico e de Perícia Suprema causado passa a ignorar adicionalmente #4[i]% da DEF do alvo.",
+        "params": [
+            [0.24, 0.2, 0.12, 0.12, 0.12],
+            [0.28, 0.23, 0.14, 0.14, 0.14],
+            [0.32, 0.26, 0.16, 0.16, 0.16],
+            [0.36, 0.29, 0.18, 0.18, 0.18],
+            [0.4, 0.32, 0.2, 0.2, 0.2]
+        ],
+        "properties": [
+            [
+                { "type": "CriticalDamageBase", "value": 0.24 },
+                { "type": "SPRatioBase", "value": 0.12 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.28 },
+                { "type": "SPRatioBase", "value": 0.14 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.32 },
+                { "type": "SPRatioBase", "value": 0.16 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.36 },
+                { "type": "SPRatioBase", "value": 0.18 }
+            ],
+            [
+                { "type": "CriticalDamageBase", "value": 0.4 },
+                { "type": "SPRatioBase", "value": 0.2 }
+            ]
+        ]
+    },
+    "23067": {
+        "id": "23067",
+        "skill": "Cântico",
+        "desc": "Aumenta o ATQ do usuário em #1[i]%. Depois que o usuário usa sua Perícia Suprema, Avança Adiante as ações de todos os aliados em #2[i]%. Ao mesmo tempo, o usuário recebe \"Nossa Melodia\", que aumenta o Dano CRIT de todos os aliados em #3[i]%, durando por #4[i] rodada(s).",
+        "params": [
+            [0.36, 0.24, 0.4, 4],
+            [0.45, 0.24, 0.5, 4],
+            [0.54, 0.24, 0.6, 4],
+            [0.63, 0.24, 0.7, 4],
+            [0.72, 0.24, 0.8, 4]
+        ],
+        "properties": [
+            [
+                { "type": "AttackAddedRatio", "value": 0.36 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.45 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.54 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.63 }
+            ],
+            [
+                { "type": "AttackAddedRatio", "value": 0.72 }
             ]
         ]
     },

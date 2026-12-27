@@ -7025,7 +7025,7 @@
         "id": "151101",
         "name": "Quem Deu Uma Risadinha no Silêncio Primordial?",
         "rank": 1,
-        "desc": "Ao entrar em combate, ganha imediatamente 5 \"Imaginouro\". Quando Aeon ★ Aha está presente, concede uma galhofa de 15% ao Dano de Euforia causado por todos os aliados-alvo.",
+        "desc": "Ao entrar em combate, ganha imediatamente 5 ponto(s) de \"Imaginouro\". Quando Aeon ★ Aha está presente, o Dano de Euforia causado por todos os aliados-alvo fica 15% mais galhofa.",
         "materials": [
             { "id": "11511", "num": 1 }
         ],
@@ -7088,7 +7088,7 @@
         "id": "151106",
         "name": "Pois Aha Disse: Você é Euforia",
         "rank": 6,
-        "desc": "Os inimigos-alvo sempre carregam o efeito \"Dívida de Euforia\", que ocupa pelo menos 20% dos PV máximos deles. Após Aeon ★ Aha usar a Perícia Suprema pela primeira vez, a ação de \"Aha\" é Avançada Adiante em 100%, e Aha ganha 100 \"Piada(s)\".",
+        "desc": "Os inimigos-alvo sempre carregam o efeito \"Dívida de Euforia\", que ocupa pelo menos 20% dos PV máximos deles. Após Aeon ★ Aha usar a Perícia Suprema pela primeira vez, a ação de \"Aha\" é Avançada Adiante em 100%, e \"Aha\" ganha 100 ponto(s) de \"Piada\".",
         "materials": [
             { "id": "11511", "num": 1 }
         ],
@@ -7246,6 +7246,159 @@
         ],
         "level_up_skills": [],
         "icon": "icon/skill/1513_rank6.png"
+    },
+    "151401": {
+        "id": "151401",
+        "name": "Emoções Preparadas e Sob Controle",
+        "rank": 1,
+        "desc": "No início da rodada de Ellen, recebe 4 acúmulo(s) de \"Mordida de Tubarão\". Quando Ellen usa \"Mergulho no Mar Gelado\", a PEN de RES a Gelo de todo o Dano causado por esse uso de \"Mergulho no Mar Gelado\" aumenta em 20%. Se esse uso de \"Mergulho no Mar Gelado\" consumir 6 acúmulos de \"Mordida de Tubarão\", Ellen Avança Adiante a ação em 25% ao término desse ataque.",
+        "materials": [
+            { "id": "11514", "num": 1 }
+        ],
+        "level_up_skills": [],
+        "icon": "icon/skill/1514_rank1.png"
+    },
+    "151402": {
+        "id": "151402",
+        "name": "Force um Sorriso Diante do Espelho",
+        "rank": 2,
+        "desc": "Após Ellen usar \"Mergulho no Mar Gelado\", \"Tubaboo\" usa imediatamente 1 instância de Ataque Extra. Sempre que \"Tubaboo\" ataca, Ellen ganha 1 acúmulo(s) extra(s) de \"Mordida de Tubarão\" e aumenta o Dano CRIT de todo o Dano causado pelo próximo \"Mergulho no Mar Gelado\" de Ellen em 40%. Esse efeito não pode ser acumulado.",
+        "materials": [
+            { "id": "11514", "num": 1 }
+        ],
+        "level_up_skills": [],
+        "icon": "icon/skill/1514_rank2.png"
+    },
+    "151403": {
+        "id": "151403",
+        "name": "Manhã Açucarada",
+        "rank": 3,
+        "desc": "Nv. da Perícia +2, até no máximo Nv. 15.\nNv. do Talento +2, até no máximo Nv. 15.",
+        "materials": [
+            { "id": "11514", "num": 1 }
+        ],
+        "level_up_skills": [
+            { "id": "151402", "num": 2 },
+            { "id": "151404", "num": 2 },
+            { "id": "151405", "num": 2 }
+        ],
+        "icon": "icon/skill/1514_skill.png"
+    },
+    "151404": {
+        "id": "151404",
+        "name": "Basta Oferecer Amor",
+        "rank": 4,
+        "desc": "Quando Ellen usa \"Mergulho no Mar Gelado\", todo o Dano causado por esse uso de \"Mergulho no Mar Gelado\" ignora 24% da DEF dos alvos.",
+        "materials": [
+            { "id": "11514", "num": 1 }
+        ],
+        "level_up_skills": [],
+        "icon": "icon/skill/1514_rank4.png"
+    },
+    "151405": {
+        "id": "151405",
+        "name": "Depois da Aula, Mar Adentro",
+        "rank": 5,
+        "desc": "Nv. da Perícia Suprema +2, até no máximo Nv. 15.\nNv. do ATQ Básico +1, até no máximo Nv. 10.",
+        "materials": [
+            { "id": "11514", "num": 1 }
+        ],
+        "level_up_skills": [
+            { "id": "151403", "num": 2 },
+            { "id": "151401", "num": 1 },
+            { "id": "151408", "num": 1 },
+            { "id": "151410", "num": 1 },
+            { "id": "151412", "num": 1 },
+            { "id": "151418", "num": 1 }
+        ],
+        "icon": "icon/skill/1514_ultimate.png"
+    },
+    "151406": {
+        "id": "151406",
+        "name": "Bem Alimentada, Bem Descansada",
+        "rank": 6,
+        "desc": "Quando Ellen usa \"Mergulho no Mar Gelado\", a PEN de RES a Gelo de todo o Dano causado por esse uso de \"Mergulho no Mar Gelado\" aumenta em 20%. Após usar sua Perícia Suprema, Ellen ganha 1 acúmulo(s) de \"Instante de Alegria\". O limite máximo de acúmulos de \"Instante de Alegria\" é 2. Enquanto Ellen tiver \"Instante de Alegria\", após a rodada dela ou a \"Conexão Zero\" terminar, consome imediatamente 1 acúmulo de \"Instante de Alegria\", concede 1 rodada extra a Ellen, durante a qual ela pode usar a Perícia Suprema, e ganha 6 acúmulo(s) de \"Mordida de Tubarão\".",
+        "materials": [
+            { "id": "11514", "num": 1 }
+        ],
+        "level_up_skills": [],
+        "icon": "icon/skill/1514_rank6.png"
+    },
+    "151501": {
+        "id": "151501",
+        "name": "O Ritmo Dela Move as Estrelas",
+        "rank": 1,
+        "desc": "Enquanto o Campo estiver ativo, depois que um personagem aliado usar um ataque que causa Dano de ATQ Básico, ele causa adicionalmente 1 instância de Dano Verdadeiro igual a 24% do Dano total desse ataque ao alvo atingido com os PV atuais mais altos. O efeito de regeneração de Energia do Rastro \"Ária de Filigrana\" aumenta para 20.",
+        "materials": [
+            { "id": "11515", "num": 1 }
+        ],
+        "level_up_skills": [],
+        "icon": "icon/skill/1515_rank1.png"
+    },
+    "151502": {
+        "id": "151502",
+        "name": "O Sol Se Põe nos Olhos Dela",
+        "rank": 2,
+        "desc": "A Perícia aumenta o ATQ de todos os aliados-alvo em um valor igual a 12% do ATQ de Astra Yao. Cada acúmulo de \"Síncope\" também aumenta o Dano CRIT de todos os aliados-alvo em 4%, até um aumento máximo de 40%.",
+        "materials": [
+            { "id": "11515", "num": 1 }
+        ],
+        "level_up_skills": [],
+        "icon": "icon/skill/1515_rank2.png"
+    },
+    "151503": {
+        "id": "151503",
+        "name": "Psiu, o Vento Tem Ouvidos",
+        "rank": 3,
+        "desc": "Nv. da Perícia +2, até no máximo Nv. 15.\nNv. do Talento +2, até no máximo Nv. 15.",
+        "materials": [
+            { "id": "11515", "num": 1 }
+        ],
+        "level_up_skills": [
+            { "id": "151502", "num": 2 },
+            { "id": "151504", "num": 2 },
+            { "id": "151505", "num": 2 }
+        ],
+        "icon": "icon/skill/1515_skill.png"
+    },
+    "151504": {
+        "id": "151504",
+        "name": "Torrado Sozinho dos Dois Lados",
+        "rank": 4,
+        "desc": "O multiplicador de Dano de \"Cadência em Cascata\" aumenta em 60% do multiplicador original, e o multiplicador de Dano da Perícia Suprema aumenta em 100% do multiplicador original.",
+        "materials": [
+            { "id": "11515", "num": 1 }
+        ],
+        "level_up_skills": [],
+        "icon": "icon/skill/1515_rank4.png"
+    },
+    "151505": {
+        "id": "151505",
+        "name": "A Agulha Grava a Alma Dela",
+        "rank": 5,
+        "desc": "Nv. da Perícia Suprema +2, até no máximo Nv. 15.\nNv. do ATQ Básico +1, até no máximo Nv. 10.",
+        "materials": [
+            { "id": "11515", "num": 1 }
+        ],
+        "level_up_skills": [
+            { "id": "151503", "num": 2 },
+            { "id": "151501", "num": 1 },
+            { "id": "151508", "num": 1 },
+            { "id": "151510", "num": 1 },
+            { "id": "151512", "num": 1 }
+        ],
+        "icon": "icon/skill/1515_ultimate.png"
+    },
+    "151506": {
+        "id": "151506",
+        "name": "Até as Luzes da Ribalta Acenderem",
+        "rank": 6,
+        "desc": "Enquanto o Campo estiver ativo, a PEN de RES a Todos os Tipos de todos os aliados-alvo aumenta em 20%. Após Astra Yao usar sua Perícia Suprema, regenera uma quantidade fixa de 240 de Energia. Esse efeito pode ser ativado novamente a cada 4 instância(s) de Perícia Suprema utilizada(s). Quando o combate começa, Astra Yao ganha 10 acúmulo(s) de \"Síncope\".",
+        "materials": [
+            { "id": "11515", "num": 1 }
+        ],
+        "level_up_skills": [],
+        "icon": "icon/skill/1515_rank6.png"
     },
     "800101": {
         "id": "800101",
